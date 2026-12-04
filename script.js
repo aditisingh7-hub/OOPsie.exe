@@ -70,4 +70,8 @@ function getReply(message) {
     else {
         return "Sorry, I couldn't understand that. You can ask me about events, registration, timings or contact details.";
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> d1b2c7e7898795282b0f3b4daf8508273e53b71c
