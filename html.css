@@ -1,0 +1,35 @@
+.ai-box {
+    position: absolute;
+    right: 20px;
+    top: 150px;
+
+    width: 250px;
+    padding: 20px;
+
+    background-color: white;
+    border: 3px solid #3C441B;
+    border-radius: 15px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+
+    z-index: 999;
+    box-sizing: border-box;
+}
+
+.ai-box h3 {
+    color: #3C441B;
+    margin-top: 0;
+}
+
+.ai-box button {
+    padding: 10px;
+    background-color: #3C441B;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.ai-box button:hover {
+    background-color: #626B32;
+}
