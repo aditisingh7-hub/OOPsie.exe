@@ -39,3 +39,140 @@
     color: #454b35;
     line-height: 1.6;
 }
+/* TEAM DETAILS */
+
+.team-section {
+    margin: 40px 20px;
+}
+
+.section-heading {
+    color: #3C441B;
+    font-size: 26px;
+    border-bottom: 2px solid #d5d0bd;
+    padding-bottom: 10px;
+}
+
+.team-card {
+    background: #fffefa;
+    border: 1px solid #d5d0bd;
+    padding: 25px;
+    margin-top: 20px;
+}
+
+.team-card h1 {
+    color: #3C441B;
+    font-size: 32px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.team-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.team-table th {
+    background: #53684E;
+    color: white;
+    padding: 16px;
+}
+
+.team-table td {
+    padding: 18px 16px;
+    border-bottom: 1px solid #ddd8c8;
+}
+
+.team-table tbody tr:nth-child(even) {
+    background: #f5f1e5;
+}
+
+/* CLOSING MESSAGE */
+
+.invitation-section {
+    background: #fffefa;
+    border: 1px solid #d5d0bd;
+    margin: 40px 20px;
+    padding: 35px 25px;
+    text-align: center;
+}
+
+.invitation-section h1 {
+    color: #3C441B;
+    font-size: 34px;
+}
+
+.invitation-section p {
+    color: #55594a;
+    font-size: 20px;
+    line-height: 1.8;
+    margin: 25px 0;
+}
+
+.explore-btn {
+    display: inline-block;
+    background: #53684E;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.explore-btn:hover {
+    background: #3C441B;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .about-objectives,
+    .team-section,
+    .invitation-section {
+        margin: 25px 12px;
+    }
+
+    .about-objectives,
+    .team-card {
+        padding: 18px;
+    }
+
+    .about-objectives h1,
+    .team-card h1 {
+        font-size: 26px;
+    }
+
+    .about-objectives p {
+        font-size: 16px;
+    }
+
+    .team-table {
+        min-width: 520px;
+    }
+
+    .invitation-section h1 {
+        font-size: 26px;
+    }
+
+    .invitation-section p {
+        font-size: 17px;
+    }
+}
+/* UNIFORM HEADING STYLE */
+
+.about-content h2,
+.about-Objectives h2,
+.team-section .section-heading,
+.team-card h1,
+.invitation-section h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 32px;
+    font-weight: bold;
+    color: #3C441B;
+    text-align: center;
+}
+
