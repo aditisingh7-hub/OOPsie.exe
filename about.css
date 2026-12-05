@@ -46,7 +46,7 @@ body {
 }
 
 .about-label {
-    color: #899477;
+    color: #3C441B;
     font-size: 12px;
     letter-spacing: 4px;
     font-weight: bold;
@@ -62,12 +62,12 @@ body {
 .heading-line {
     width: 65px;
     height: 3px;
-    background: #899477;
+    background: #3C441B;
     margin-bottom: 25px;
 }
 
 .about-content p {
-    color: #666657;
+    color: #3C441B;
     font-size: 15px;
     line-height: 1.9;
     margin-bottom: 18px;
@@ -83,7 +83,7 @@ body {
 }
 
 .about-highlight span {
-    color: #899477;
+    color: #3C441B;
     font-size: 22px;
     margin-right: 8px;
 }
@@ -200,7 +200,7 @@ body {
 }
 
 .team-heading span {
-    color: #899477;
+    color: #3C441B;
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 4px;
@@ -216,12 +216,12 @@ body {
 .team-line {
     width: 65px;
     height: 3px;
-    background: #899477;
+    background: #3C441B;
     margin: 0 auto 20px;
 }
 
 .team-heading p {
-    color: #666657;
+    color: #3C441B;
     font-size: 15px;
     line-height: 1.7;
 }
@@ -256,7 +256,7 @@ body {
     left: 0;
     width: 100%;
     height: 5px;
-    background: #899477;
+    background: #3C441B;
 }
 
 /* CARD HOVER */
@@ -264,7 +264,7 @@ body {
 .team-card:hover {
     transform: translateY(-8px);
     box-shadow: 0 12px 28px rgba(60, 68, 27, 0.15);
-    border-color: #899477;
+    border-color: #3C441B;
 }
 
 /* MEMBER NUMBER */
@@ -272,7 +272,7 @@ body {
 .team-number {
     font-family: Georgia, serif;
     font-size: 35px;
-    color: #B7C1A5;
+    color: #91a066;
     margin-bottom: 20px;
 }
 
@@ -288,7 +288,7 @@ body {
 /* REGISTRATION NUMBER */
 
 .team-card p {
-    color: #666657;
+    color: #545445;
     font-size: 13px;
     margin-bottom: 22px;
 }
