@@ -27,12 +27,24 @@
     justify-content: space-between;
     overflow: hidden;
     z-index: 2;
+
+    background-image: url("image/greenbg.jpg");
+    background-size: cover;
+    background-position: center;
 }
+.admin-intro::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(223, 211, 165, 0.70);
+    z-index: 0;
+}
+
 
 
 /* BRAND */
 
-.admin-brand {
+/*.admin-brand {
     display: flex;
     flex-direction: column;
     color: #3C441B;
@@ -42,14 +54,40 @@
     font-family: Georgia, serif;
     font-size: 30px;
     font-weight: bold;
+    color: #3C441B;
+    font-weight: 700;
 }
 
 .admin-brand-college {
-    font-size: 11px;
+    font-size: 16px;
     letter-spacing: 4px;
     margin-top: 5px;
+    color: #3C441B;
+    font-weight: 700;
+}*/
+/* BRAND */
+
+.admin-brand {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 2;
 }
 
+.admin-brand-name {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #3C441B;
+}
+
+.admin-brand-college {
+    font-size: 16px;
+    letter-spacing: 4px;
+    margin-top: 5px;
+    font-weight: 700;
+    color: #3C441B;
+}
 
 /* INTRO TEXT */
 
@@ -61,9 +99,9 @@
 }
 
 .admin-tagline {
-    font-size: 11px;
+    font-size: 13px;
     letter-spacing: 3px;
-    color: #777b60;
+    color: #3C441B;
     margin-bottom: 20px;
 }
 
@@ -71,16 +109,16 @@
     font-family: Georgia, serif;
     font-size: 52px;
     line-height: 1.12;
-    color: #454b35;
+    color: #3C441B;
 }
 
 .admin-message h1 span {
-    color: #9DA360;
+    color: #3C441B;
     font-style: italic;
 }
 
 .admin-description {
-    color: #9DA360;
+    color: #3C441B;
     font-size: 15px;
     line-height: 1.8;
     max-width: 330px;
@@ -90,7 +128,7 @@
 
 /* DECORATIVE CIRCLES */
 
-.shape-circle {
+/*.shape-circle {
     position: absolute;
     width: 180px;
     height: 180px;
@@ -125,7 +163,7 @@
     color: #899477;
     right: 200px;
     top: 220px;
-}
+}*/
 
 
 /* BOTTOM TEXT */
