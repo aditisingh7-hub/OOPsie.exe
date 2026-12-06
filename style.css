@@ -140,12 +140,10 @@ p{
     text-align: center;
 }
 
-h1{
-    color:#3C441B;
-}
-#adi{
+#front h1{
     color:white;
-}
+} 
+
 #fourth {
     width: 100%;
     min-height: 500px;
@@ -430,4 +428,5 @@ nav .login-btn{ background:white; color:black; padding:8px 18px; border-radius:2
         width: 100%;
     }
 }
+
 
