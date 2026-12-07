@@ -11,7 +11,11 @@
     width : 100%;
     position : relative;
     border : 5px solid #3C441B;
-    background-image : url("https://www.gecbuxar.ac.in/wp-content/uploads/sites/3/2026/10/file_6ad1c4cf67c05-scaled.jpeg");
+    /*background-image : url("https://www.gecbuxar.ac.in/wp-content/uploads/sites/3/2026/10/file_6ad1c4cf67c05-scaled.jpeg");*/
+    background-image: linear-gradient(
+    rgba(60, 68, 27, 0.6),
+    rgba(60, 68, 27, 0.6)
+), url("https://www.gecbuxar.ac.in/wp-content/uploads/sites/3/2026/10/file_6ad1c4cf67c05-scaled.jpeg");
     background-size : 100% 100%;
     background-repeat : no-repeat;
 }
@@ -136,12 +140,10 @@ p{
     text-align: center;
 }
 
-h1{
-    color:#3C441B;
-}
-#adi{
+#front h1{
     color:white;
-}
+} 
+
 #fourth {
     width: 100%;
     min-height: 500px;
@@ -402,7 +404,7 @@ nav .login-btn{ background:white; color:black; padding:8px 18px; border-radius:2
 
 #register button {
     padding: 14px;
-    background: #ff7a18;
+    background:#3C441B;
     color: white;
     border: none;
     border-radius: 10px;
@@ -429,4 +431,5 @@ nav .login-btn{ background:white; color:black; padding:8px 18px; border-radius:2
 #adi{
     color:white;
 }
+
 

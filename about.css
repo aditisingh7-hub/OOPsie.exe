@@ -1,178 +1,365 @@
-/* OBJECTIVES SECTION */
-.about-Objectives {
-    padding: 60px 8%;
-    background-color: #e8dcc5;
-    text-align: center;
+body {
+    background-color: #DFD3A5;
+    font-family: Arial, sans-serif;
+    color: #3C441B;
+}
+/* WHO WE ARE SECTION */
+
+.who-we-are {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 30px 0;
 }
 
-.about-Objectives h2 {
-    color: #454b35;
-    margin-bottom: 40px;
+/* LEFT IMAGE */
+
+.about-image {
+    flex: 1;
+    height: 430px;
+    overflow: hidden;
+    border-radius: 12px;
+    position: relative;
 }
-/* CONTAINER OF ALL CARDS */
-.objective-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: stretch;
-    gap: 30px;
+
+.about-image img {
     width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.about-image:hover img {
+    transform: scale(1.05);
+}
+
+/* RIGHT CONTENT */
+
+.about-content {
+    flex: 1;
+    padding: 20px 0;
+}
+
+.about-label {
+    color: #3C441B;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.about-content h2 {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    color: #3C441B;
+    margin: 18px 0;
+}
+
+.heading-line {
+    width: 65px;
+    height: 3px;
+    background: #3C441B;
+    margin-bottom: 25px;
+}
+
+.about-content p {
+    color: #3C441B;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+.about-highlight {
+    margin-top: 28px;
+    color: #3C441B;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-style: italic;
+}
+
+.about-highlight span {
+    color: #3C441B;
+    font-size: 22px;
+    margin-right: 8px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .who-we-are {
+        flex-direction: column;
+        gap: 30px;
+        margin: 45px auto;
+    }
+
+    .about-image {
+        width: 100%;
+        height: 300px;
+    }
+
+    .about-content {
+        width: 100%;
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+}
+/* OUR OBJECTIVES */
+
+.our-objectives {
+    width: 90%;
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 30px 0;
+}
+
+.objective-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.objective-title h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #3C441B;
+    margin-bottom: 12px;
+}
+
+.objective-title p {
+    color: #3C441B;
+    font-size: 14px;
+}
+
+.objective-cards {
+    display: flex;
+    gap: 25px;
+}
+
+.objective-box {
+    flex: 1;
+    background: #9DA360;
+    padding: 30px;
+    border: 1px solid #3C441B;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.objective-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(60, 68, 27, 0.12);
+}
+
+.objective-box span {
+    color:#3C441B;
+    font-family: Georgia, serif;
+    font-size: 16px;
+}
+
+.objective-box h3 {
+    color: #3C441B;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin: 20px 0 15px;
+}
+
+.objective-box p {
+    color: #3C441B;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .objective-cards {
+        flex-direction: column;
+    }
+}
+/* ============================= */
+/*       MEET OUR TEAM           */
+/* ============================= */
+
+.team-section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 45px 0;
+}
+
+/* TEAM HEADING */
+
+.team-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.team-heading span {
+    color: #3C441B;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.team-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: #3C441B;
+    margin: 15px 0;
+}
+
+.team-line {
+    width: 65px;
+    height: 3px;
+    background: #3C441B;
+    margin: 0 auto 20px;
+}
+
+.team-heading p {
+    color: #3C441B;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* TEAM MEMBER GRID */
+
+.team-members {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
 }
 
 /* INDIVIDUAL CARDS */
-.objective-card {
-    background-color: #a3ae91;
-    flex: 1;
-    padding: 35px 25px;
-    border-radius: 20px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-    box-sizing: border-box;
-}
-
-/* CARD HEADING */
-.objective-card h3 {
-    color: #454b35;
-    margin-bottom: 15px;
-}
-
-/* CARD PARAGRAPH */
-.objective-card p {
-    color: #454b35;
-    line-height: 1.6;
-}
-/* TEAM DETAILS */
-
-.team-section {
-    margin: 40px 20px;
-}
-
-.section-heading {
-    color: #3C441B;
-    font-size: 26px;
-    border-bottom: 2px solid #d5d0bd;
-    padding-bottom: 10px;
-}
 
 .team-card {
-    background: #fffefa;
-    border: 1px solid #d5d0bd;
-    padding: 25px;
-    margin-top: 20px;
-}
-
-.team-card h1 {
-    color: #3C441B;
-    font-size: 32px;
-}
-
-.table-wrapper {
-    width: 100%;
-    overflow-x: auto;
-}
-
-.team-table {
-    width: 100%;
-    border-collapse: collapse;
-    text-align: left;
-}
-
-.team-table th {
-    background: #53684E;
-    color: white;
-    padding: 16px;
-}
-
-.team-table td {
-    padding: 18px 16px;
-    border-bottom: 1px solid #ddd8c8;
-}
-
-.team-table tbody tr:nth-child(even) {
-    background: #f5f1e5;
-}
-
-/* CLOSING MESSAGE */
-
-.invitation-section {
-    background: #fffefa;
-    border: 1px solid #d5d0bd;
-    margin: 40px 20px;
-    padding: 35px 25px;
+    background: #FFFDF8;
+    border: 1px solid #D5D8C1;
+    border-radius: 12px;
+    padding: 35px 20px;
     text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.35s ease;
 }
 
-.invitation-section h1 {
-    color: #3C441B;
-    font-size: 34px;
-}
+/* TOP DECORATIVE LINE */
 
-.invitation-section p {
-    color: #55594a;
-    font-size: 20px;
-    line-height: 1.8;
-    margin: 25px 0;
-}
-
-.explore-btn {
-    display: inline-block;
-    background: #53684E;
-    color: white;
-    text-decoration: none;
-    padding: 15px 25px;
-    font-weight: bold;
-    margin-top: 10px;
-}
-
-.explore-btn:hover {
+.team-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
     background: #3C441B;
 }
 
-/* MOBILE RESPONSIVENESS */
+/* CARD HOVER */
+
+.team-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(60, 68, 27, 0.15);
+    border-color: #3C441B;
+}
+
+/* MEMBER NUMBER */
+
+.team-number {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    color: #91a066;
+    margin-bottom: 20px;
+}
+
+/* MEMBER NAME */
+
+.team-card h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    color: #3C441B;
+    margin-bottom: 15px;
+}
+
+/* REGISTRATION NUMBER */
+
+.team-card p {
+    color: #545445;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+/* GITHUB BUTTON */
+
+.team-card a {
+    display: inline-block;
+    text-decoration: none;
+    color: #3C441B;
+    background: #DFD3A3;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.team-card a:hover {
+    background: #3C441B;
+    color: #FDF6EA;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .team-members {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .team-members {
+        grid-template-columns: 1fr;
+    }
+
+    .team-heading h2 {
+        font-size: 34px;
+    }
+
+    .team-section {
+        margin: 45px auto;
+    }
+}
+/* CLOSING QUOTE */
+
+.closing-quote {
+    background: #3C441B;
+    width: 100%;
+    padding: 55px 20px;
+    text-align: center;
+    margin-top: 80px;
+    box-sizing: border-box;
+}
+
+.closing-quote p {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-style: italic;
+    color: #FDF6EA;
+    margin-bottom: 18px;
+}
+
+.closing-quote span {
+    color: #B7C1A5;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
 
 @media (max-width: 600px) {
-
-    .about-objectives,
-    .team-section,
-    .invitation-section {
-        margin: 25px 12px;
-    }
-
-    .about-objectives,
-    .team-card {
-        padding: 18px;
-    }
-
-    .about-objectives h1,
-    .team-card h1 {
-        font-size: 26px;
-    }
-
-    .about-objectives p {
-        font-size: 16px;
-    }
-
-    .team-table {
-        min-width: 520px;
-    }
-
-    .invitation-section h1 {
-        font-size: 26px;
-    }
-
-    .invitation-section p {
-        font-size: 17px;
+    .closing-quote p {
+        font-size: 20px;
     }
 }
-/* UNIFORM HEADING STYLE */
-
-.about-content h2,
-.about-Objectives h2,
-.team-section .section-heading,
-.team-card h1,
-.invitation-section h1 {
-    font-family: Georgia, 'Times New Roman', serif;
-    font-size: 32px;
-    font-weight: bold;
-    color: #3C441B;
-    text-align: center;
-}
-
