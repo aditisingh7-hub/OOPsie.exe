@@ -1,0 +1,24 @@
+#dba{
+    height: 1600px;
+    width:100%;
+    background-color: #DFD3A5;
+    border:5px solid #3C441B;
+    margin : 8px;
+    padding : 8px;
+    text-decoration: underline;
+}
+#dba1, #dba2, #dba3, #dba4, #dba5, #dba6, #dba7, #dba8{
+    height: 190px;
+    width: 100%;
+    float: left;
+    border:2px solid #3C441B;
+    text-align: center;
+    color: #3C441B;
+    line-height: 1.5;
+}
+h2{
+    text-decoration: underline;
+    text-align :left;
+    margin-top: 8px;
+    margin-left: 8px;
+}
